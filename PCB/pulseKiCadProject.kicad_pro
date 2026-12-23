@@ -580,9 +580,9 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "V1/",
+      "plot": "V1.2/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "pulseKiCadProject.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
