@@ -96,7 +96,7 @@
 		(descr "tactile push button, 6x6mm e.g. PHAP33xx series, height=4.3mm")
 		(tags "tact sw push 6mm")
 		(property "Reference" "SW5"
-			(at 3.25 -2 0)
+			(at 3.25 7 0)
 			(layer "F.SilkS")
 			(uuid "6dce4160-c8c3-4f84-982b-46e23fdb3584")
 			(effects
@@ -107,7 +107,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 3.75 6.7 0)
+			(at 3.25 -2 0)
 			(layer "F.Fab")
 			(uuid "f0154a89-5037-4cd8-9f53-437812e11352")
 			(effects
@@ -450,7 +450,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C2"
-			(at -2.75 0 90)
+			(at 0 1.75 90)
 			(layer "F.SilkS")
 			(uuid "5de165f7-941a-49a2-8a62-3eedc4452cf2")
 			(effects
@@ -461,7 +461,7 @@
 			)
 		)
 		(property "Value" "2.2uF"
-			(at 0 3 90)
+			(at 0 3.25 90)
 			(layer "F.Fab")
 			(uuid "57ffaf68-7d58-48a0-ad1f-206275aafde8")
 			(effects
@@ -607,7 +607,7 @@
 		(uuid "2fbd945d-a689-4960-be76-e01842d13d39")
 		(at 93.8511 84.1836 -90)
 		(property "Reference" "DS1"
-			(at -14.9225 -31.4325 90)
+			(at 18.75 27.25 180)
 			(layer "F.SilkS")
 			(uuid "35070225-ab3d-4c7a-8489-58cfa0a6efa6")
 			(effects
@@ -2162,7 +2162,7 @@
 		(descr "tactile push button, 6x6mm e.g. PHAP33xx series, height=4.3mm")
 		(tags "tact sw push 6mm")
 		(property "Reference" "SW1"
-			(at 3.25 -2 0)
+			(at 3.25 7 0)
 			(layer "F.SilkS")
 			(uuid "ea19e675-5282-498a-9863-7bfa45173b1f")
 			(effects
@@ -2173,7 +2173,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 3.75 6.7 0)
+			(at 3.25 -2 0)
 			(layer "F.Fab")
 			(uuid "0747e3c2-03b4-4d41-8d05-8c24b803f470")
 			(effects
@@ -2516,7 +2516,7 @@
 		(descr "tactile push button, 6x6mm e.g. PHAP33xx series, height=4.3mm")
 		(tags "tact sw push 6mm")
 		(property "Reference" "SW4"
-			(at 3.25 -2 0)
+			(at 3.25 7 0)
 			(layer "F.SilkS")
 			(uuid "8faa33a8-c0cd-4774-84ac-06ecbcdae113")
 			(effects
@@ -2527,7 +2527,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 3.75 6.7 0)
+			(at 3.25 -2 0)
 			(layer "F.Fab")
 			(uuid "37d8431c-bc1e-452d-8ea8-6d5f2df9da5b")
 			(effects
@@ -2870,7 +2870,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C5"
-			(at 0 -1.68 0)
+			(at 0 1.75 0)
 			(layer "F.SilkS")
 			(uuid "87f42d61-882a-49f4-9043-fc9cdafb833b")
 			(effects
@@ -2881,7 +2881,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 0 1.68 0)
+			(at 0 3 0)
 			(layer "F.Fab")
 			(uuid "f361e82d-e46e-4ba7-9f3b-21a27691c2c5")
 			(effects
@@ -3027,7 +3027,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C3"
-			(at 3 0.75 90)
+			(at 0 1.75 90)
 			(layer "F.SilkS")
 			(uuid "41e0a0b6-f74e-4aea-9ddc-d244ee9dddc7")
 			(effects
@@ -3345,7 +3345,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C4"
-			(at -5.75 -0.25 0)
+			(at -2.75 0 0)
 			(layer "F.SilkS")
 			(uuid "02c5c72b-cc01-44b8-802c-dd089f64da0a")
 			(effects
@@ -3356,7 +3356,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at -7 1 0)
+			(at -4 1.25 0)
 			(layer "F.Fab")
 			(uuid "e43b029d-22f4-4428-b362-8ca4a3e1517d")
 			(effects
@@ -3504,7 +3504,7 @@
 		(descr "tactile push button, 6x6mm e.g. PHAP33xx series, height=4.3mm")
 		(tags "tact sw push 6mm")
 		(property "Reference" "SW2"
-			(at 3.25 -2 0)
+			(at 3.25 7 0)
 			(layer "F.SilkS")
 			(uuid "b3e1da7b-4227-4af5-846f-a19715837da1")
 			(effects
@@ -3515,7 +3515,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 3.75 6.7 0)
+			(at 3.25 -2 0)
 			(layer "F.Fab")
 			(uuid "b29d1c51-378a-41f1-9063-1c776651ee29")
 			(effects
@@ -3856,7 +3856,7 @@
 		(uuid "c2bfbb9a-7b48-4aca-a81c-afd9e1794b27")
 		(at 71.501099 121.8086 180)
 		(property "Reference" "J1"
-			(at -8.045684 4.631145 0)
+			(at -0.100001 9.375 0)
 			(layer "F.SilkS")
 			(uuid "259f02a8-f7f7-463d-b708-4a1bef06b410")
 			(effects
@@ -4370,7 +4370,7 @@
 		(descr "tactile push button, 6x6mm e.g. PHAP33xx series, height=4.3mm")
 		(tags "tact sw push 6mm")
 		(property "Reference" "SW3"
-			(at 3.25 -2 0)
+			(at 3.25 7 0)
 			(layer "F.SilkS")
 			(uuid "b416fa0c-aaaf-4e00-9fd5-09a7d0f0a6bc")
 			(effects
@@ -4381,7 +4381,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 3.75 6.7 0)
+			(at 3.25 -2 0)
 			(layer "F.Fab")
 			(uuid "e4282ff6-67fc-42b4-80b1-8358146e3902")
 			(effects
@@ -4724,7 +4724,7 @@
 		(descr "TRS 3.5mm, horizontal, through-hole, https://www.cuidevices.com/product/resource/pdf/sj1-352xn.pdf")
 		(tags "TRS audio jack stereo horizontal")
 		(property "Reference" "J2"
-			(at -2.6375 -11.575 0)
+			(at 0 -8.55 0)
 			(layer "F.SilkS")
 			(uuid "37396a02-b9ab-4667-ae46-2e89f84f97bb")
 			(effects
@@ -4735,7 +4735,7 @@
 			)
 		)
 		(property "Value" "AudioJack3"
-			(at -2.6375 -12.775 0)
+			(at 0 -9.75 0)
 			(layer "F.Fab")
 			(uuid "749b5268-cd88-48d0-a59b-726cc934881f")
 			(effects
@@ -5251,7 +5251,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C6"
-			(at -6.05 -0.75 0)
+			(at -2.8 0 0)
 			(layer "F.SilkS")
 			(uuid "5f784d1e-9e12-42a6-b0da-96cd7710cb87")
 			(effects
@@ -5262,7 +5262,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at -7.05 0.5 0)
+			(at -6.55 0 0)
 			(layer "F.Fab")
 			(uuid "85fd5671-2973-4b5f-9884-0a4f70db8e2c")
 			(effects
