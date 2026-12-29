@@ -3,6 +3,9 @@ A modern (and customised) version of an ipod, because it is wayyy too outdated.
 I'm building this bc I want something I can listen to songs on while travelling, that doesn't have distractions like youtube or social media (and also since I don't have a smartphone yet)
 I *may* add some simple games like minesweeper or tetris onto it later
 
+(in the BOM, the row that has "total" is incorrect, the one that has "TOTAL" is correct)
+
+
 ## Main components
 It has 5 pushbuttons, a headphone jack and a microSD card reader.
 It uses the Adafruit 2.0" TFT for a display and is powered by an Adafruit Feather ESP32-S3 microcontroller
