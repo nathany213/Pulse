@@ -17,4 +17,4 @@ The top of the case also has my logo on it :D
 <img width="637" height="807" alt="image" src="https://github.com/user-attachments/assets/b633e30e-10b1-4fc0-b66b-3f36f8ba14e3" />
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/2e0dd4d0-c491-437f-b20c-f36cf38f8767" />
 <img width="575" height="404" alt="image" src="https://github.com/user-attachments/assets/1a135327-c3c5-4b58-b61d-d615da043416" />
-<img width="780" height="371" alt="image" src="https://github.com/user-attachments/assets/16fde0fb-beed-4137-8b07-8e48e96356ab" />
+<img width="623" height="317" alt="image" src="https://github.com/user-attachments/assets/372ee7b3-dd1e-4ec9-9887-bd220e9e3aa7" />
