@@ -1,11 +1,4 @@
 ---
-title: "Pulse"
-description: "A modern (and customised) version of an ipod, because it is way too outdated, and since phones have ads and distractions"
-created_at: "2026-11-24"
-total_time: "6h 30m"
----
-
----
 title: "Pulse "
 github: "https://github.com/nathany213/Pulse"
 description: "A modern (and customised) version of an ipod, because it is wayyy too outdated.\nI'm building this bc I want something I can listen to songs on, on the way to school, that doesn't have distractions like youtube or social media (and also since idh a phone yet lol)\nI *may* add some simple games like minesweeper or tetris onto it later "
