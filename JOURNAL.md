@@ -83,11 +83,3 @@ Also for some reason for the combined costs of JLCPCB and JLC3DP compared to my 
 Timelapse: https://lapse.hackclub.com/timelapse/NolfiPI_3Xx-
 
 **Total time spent: 4h**
-
-
-
-btw the project is now called pulse instead of (Ipod ultra pro max upgraded premium+)²
-
-Timelapse: https://lapse.hackclub.com/timelapse/bvjxjxp9D11I
-
-**Total time spent: 2h**
